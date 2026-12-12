@@ -2,7 +2,7 @@
   "name": "pydantic_settings",
   "package": "pydantic-settings",
   "version": "1.0.0",
-  "title": "مكتبة pydantic_settings — مكتبة pydantic_settings للغة APL للغة APL",
+  "title": "مكتبة pydantic_settings للغة APL",
   "description": "مكتبة pydantic_settings للغة APL. كلمات عربية للغة APL تلف حزمة pydantic_settings.",
   "entry": "pydantic_settings_funcs.py",
   "license": "PSF-2.0",
