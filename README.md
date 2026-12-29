@@ -1,3 +1,5 @@
+Last updated: 2026-12-12
+
 # مكتبة pydantic_settings للغة APL
 
 مكتبة pydantic_settings للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydantic_settings`.
